@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Cómo Empezar a Invertir en Acciones — Guía Fácil para Principiantes (2025)</title>
+<meta name="description" content="Guía práctica y actualizada (2025) para empezar a invertir en acciones desde cero. Apps recomendadas, estrategias, riesgos, ejemplos y recursos para Latinoamérica." />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📈</text></svg>">
+<style>
+:root{
+--bg:#0b0e1a;
+--card:#0f1524;
+--muted:#9aa8bf;
+--accent:#4da6ff;
+--accent-2:#66b3ff;
+--text:#f4f7fb;
+--glass: rgba(255,255,255,0.04);
+--radius:14px;
+}
+
+[data-theme="light"]{
+--bg: #f6f8fb;
+--card: #ffffff;
+--muted: #596374;
+--accent: #0a66ff;
+--accent-2: #0f7bff;
+--text: #0b1624;
+--glass: rgba(0,0,0,0.03);
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+margin:0;
+font-family: Inter, Roboto, system-ui, -apple-system, "Segoe UI", "Helvetica Neue", Arial;
+background:linear-gradient(180deg,var(--bg),#030511 60%);
+color:var(--text);
+-webkit-font-smoothing:antialiased;
+-moz-osx-font-smoothing:grayscale;
+scroll-behavior:smooth;
+line-height:1.6;
+padding-bottom:60px;
+}
+
+/* STICKY NAV */
+.nav{
+position:sticky;
+top:0;
+z-index:40;
+backdrop-filter: blur(6px);
+background: linear-gradient(180deg, rgba(5,8,15,0.6), rgba(5,8,15,0.35));
+border-bottom: 1px solid rgba(255,255,255,0.03);
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:10px 18px;
+gap:10px;
+}
+
+.nav .left{display:flex;align-items:center;gap:12px}
+/* logo */
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+text-decoration:none;
+color:var(--text);
+}
+.logo svg{width:40px;height:40px;flex-shrink:0}
+.site-title{
+display:flex;
+flex-direction:column;
+line-height:1;
+}
+.site-title .main{font-weight:700;font-size:0.95rem;color:var(--accent)}
+.site-title .sub{font-size:0.72rem;color:var(--muted);margin-top:2px}
+
+.nav .links{display:flex;gap:12px;align-items:center}
+.nav a{
+color:var(--muted);
+text-decoration:none;
+font-weight:600;
+font-size:0.92rem;
+padding:8px 10px;
+border-radius:8px;
+}
+.nav a:hover{color:var(--text);background:var(--glass)}
+.cta{
+background:linear-gradient(90deg,var(--accent),var(--accent-2));
+color:white;padding:8px 12px;border-radius:10px;font-weight:700;text-decoration:none;
+box-shadow: 0 6px 18px rgba(77,166,255,0.12);
+}
+
+.toggle{
+display:flex;
+gap:8px;
+align-items:center;
+background:transparent;border:1px solid rgba(255,255,255,0.04);
+padding:6px;border-radius:10px;
+cursor:pointer;color:var(--muted)
+}
+
+/* CONTAINER */
+.container{
+max-width:1050px;
+margin:28px auto;
+padding:0 18px;
+}
+
+header.hero{
+display:grid;
+gap:18px;
+grid-template-columns: 1fr;
+align-items:center;
+margin-bottom:20px;
+}
+
+.card{
+background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+border-radius:var(--radius);
+padding:22px;
+box-shadow: 0 10px 30px rgba(2,6,23,0.6);
+border: 1px solid rgba(255,255,255,0.03);
+}
+
+.hero-title{
+font-size:1.9rem;
+margin:0 0 6px 0;
+color:var(--text);
+}
+.hero-sub{color:var(--muted);margin:0 0 14px 0;font-size:1.02rem}
+
+.grid{
+display:grid;
+grid-template-columns: 1fr 360px;
+gap:18px;
+margin-top:18px;
+}
+
+/* main content */
+main{display:flex;flex-direction:column;gap:18px}
+section{background:var(--card);padding:20px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+h2{color:var(--accent);margin-top:0}
+p{color:var(--muted);margin:0 0 12px 0}
+ul{margin:8px 0 12px 18px;color:var(--muted)}
+
+/* highlight box */
+.highlight{
+background:linear-gradient(90deg, rgba(77,166,255,0.06), rgba(102,179,255,0.02));
+border-left:4px solid var(--accent);
+padding:12px;border-radius:10px;color:var(--muted);
+margin-top:8px;
+}
+
+/* promoted list */
+.pill-grid{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.pill{background:transparent;border:1px solid rgba(255,255,255,0.04);padding:8px 12px;border-radius:999px;color:var(--muted);font-weight:600}
+
+/* table */
+.compare{width:100%;border-collapse:collapse;margin-top:12px}
+.compare th, .compare td{padding:10px;border-bottom:1px solid rgba(255,255,255,0.03);text-align:left;color:var(--muted);font-size:0.95rem}
+.compare th{color:var(--accent);font-weight:700}
+
+/* accordion */
+.accordion{
+margin-top:10px;border-radius:10px;overflow:hidden;
+}
+.acc-btn{
+width:100%;display:flex;justify-content:space-between;align-items:center;padding:12px;background:transparent;border:none;color:var(--accent);
+cursor:pointer;font-weight:700;border-radius:10px;font-size:0.98rem;
+}
+.panel{display:none;padding:12px 14px;background:linear-gradient(180deg, rgba(0,0,0,0.03), transparent);color:var(--muted);border-radius:8px;margin-top:8px}
+
+/* sidebar */
+aside.card{position:sticky;top:84px;align-self:flex-start}
+.small{font-size:0.92rem;color:var(--muted)}
+.btn-full{display:inline-block;margin-top:10px;padding:10px 14px;border-radius:10px;background:linear-gradient(90deg,var(--accent),var(--accent-2));color:white;font-weight:800;text-decoration:none}
+
+/* footer */
+footer{max-width:1050px;margin:40px auto 24px auto;padding:18px;color:var(--muted);font-size:0.95rem;text-align:center}
+
+/* responsive */
+@media (max-width:980px){
+.grid{grid-template-columns:1fr; }
+aside.card{position:relative;top:auto}
+.hero-title{font-size:1.6rem}
+}
+
+/* subtle animations */
+.fade-up{opacity:0;transform:translateY(8px);transition:all 600ms ease}
+.fade-up.visible{opacity:1;transform:none}
+.logo svg path{transition:fill 300ms ease}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav">
+<div class="left">
+<a class="logo" href="#inicio" aria-label="Inicio">
+<!-- Simple SVG logo -->
+<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true">
+<defs>
+<linearGradient id="g" x1="0" x2="1">
+<stop offset="0" stop-color="#4da6ff"/>
+<stop offset="1" stop-color="#66b3ff"/>
+</linearGradient>
+</defs>
+<rect x="4" y="8" width="56" height="48" rx="9" fill="url(#g)"></rect>
+<path d="M18 40 L30 24 L42 40 Z" fill="#fff" opacity="0.95"></path>
+</svg>
+<div class="site-title">
+<span class="main">Invierte Fácil</span>
+<span class="sub">Guía práctica 2025</span>
+</div>
+</a>
+</div>
+
+<div class="links" role="navigation" aria-label="Menú principal">
+<a href="#inicio">Inicio</a>
+<a href="#como">Cómo empezar</a>
+<a href="#apps">Apps</a>
+<a href="#estrat">Estrategias</a>
+<a href="#riesgos">Riesgos</a>
+<a href="#recursos">Recursos</a>
+<a class="cta" href="#empezar">Empezar</a>
+<button class="toggle" id="themeToggle" title="Cambiar tema" aria-pressed="false">🌗</button>
+</div>
+</nav>
+
+<main class="container" id="inicio">
+
+<!-- HERO -->
+<header class="hero fade-up" id="empezar">
+<div class="card">
+<h1 class="hero-title">Cómo empezar a invertir en acciones — Guía fácil para principiantes</h1>
+<p class="hero-sub">Aprende paso a paso, con apps recomendadas, estrategias sencillas y ejemplos prácticos para invertir desde Latinoamérica en 2025.</p>
+
+<div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:12px">
+<a class="btn-full" href="#como">Comenzar ahora</a>
+<a class="pill" href="#apps">Apps recomendadas</a>
+<a class="pill" href="#estrat">Estrategias</a>
+</div>
+</div>
+</header>
+
+<div class="grid">
+<main style="min-width:0">
+<!-- Intro -->
+<section class="card fade-up">
+<h2>📌 Introducción</h2>
+<p>Invertir en la bolsa significa comprar una parte (acción) de una empresa. Con el tiempo, si la empresa crece, el valor de tu inversión puede aumentar. Esta guía está diseñada para quienes nunca han invertido: explicaciones claras, pasos prácticos y recursos útiles.</p>
+
+<div class="highlight">
+<strong>Consejo rápido:</strong> Empieza con poco, aprende siempre y evita tomar decisiones impulsivas por redes sociales.
+</div>
+</section>
+
+<!-- How to start -->
+<section id="como" class="card fade-up">
+<h2>1️⃣ ¿Cómo empezar? (Paso a paso)</h2>
+<ol style="color:var(--muted);margin-left:18px">
+<li><strong>Define tu objetivo:</strong> ¿Ahorrar para una meta, generar ingresos pasivos o aprender?</li>
+<li><strong>Abre una cuenta en una app confiable</strong> (te recomiendo más abajo las mejores opciones para Latinoamérica).</li>
+<li><strong>Aprende lo básico:</strong> diferencias entre acción, ETF, dividendo, riesgo y liquidez.</li>
+<li><strong>Empieza con poco:</strong> $5–$20 USD para practicar y acostumbrarte.</li>
+<li><strong>Invierte regularmente:</strong> mensual o semanalmente (DCA: promedio de costo en dólares).</li>
+<li><strong>Revisa y ajusta:</strong> no hagas cambios por pánico cuando el mercado caiga.</li>
+</ol>
+
+<div class="accordion">
+<button class="acc-btn" aria-expanded="false">¿Qué es DCA y por qué funciona?</button>
+<div class="panel">
+<p>El DCA (Dollar-Cost Averaging) consiste en invertir la misma cantidad de dinero periódicamente. Reduce el riesgo de entrar en un mal momento y favorece resultados a largo plazo.</p>
+</div>
+</div>
+</section>
+
+<!-- Apps -->
+<section id="apps" class="card fade-up">
+<h2>📱 Mejores apps para empezar (2025)</h2>
+<p>Elegir una app segura y fácil es clave. Aquí las mejores opciones según perfil:</p>
+
+<table class="compare" aria-describedby="apps-desc">
+<thead>
+<tr><th>App</th><th>Ideal para</th><th>Ventajas</th></tr>
+</thead>
+<tbody>
+<tr><td>Robinhood</td><td>Principiantes (EE. UU.)</td><td>Interfaz simple, comisiones bajas</td></tr>
+<tr><td>eToro</td><td>Quienes quieren copiar operaciones</td><td>Social trading, acceso global</td></tr>
+<tr><td>Interactive Brokers (IBKR)</td><td>Inversores internacionales</td><td>Mercados globales, bajos spreads</td></tr>
+<tr><td>Webull</td><td>Jóvenes que quieren herramientas</td><td>Gráficos avanzados, sin comisiones</td></tr>
+<tr><td>Fintual / GBM</td><td>Latinoamérica</td><td>Local, cumplimiento regional</td></tr>
+</tbody>
+</table>
+
+<div id="apps-desc" class="small" style="margin-top:10px;color:var(--muted)">
+Nota: verifica la disponibilidad desde tu país y las comisiones locales antes de abrir cuenta.
+</div>
+</section>
+
+<!-- How much money -->
+<section class="card fade-up">
+<h2>💸 ¿Cuánto dinero necesito para empezar?</h2>
+<p>Puedes comenzar con montos muy bajos. Muchas plataformas permiten fracciones de acción (ej.: 1/10 de acción). Lo importante es la constancia.</p>
+
+<div class="highlight">
+<strong>Ejemplo práctico:</strong> Si inviertes $20 USD al mes durante 10 años con rendimiento promedio del 7% anual, tus resultados crecen significativamente por el interés compuesto.
+</div>
+</section>
+
+<!-- Strategy -->
+<section id="estrat" class="card fade-up">
+<h2>📈 Estrategias simples para principiantes</h2>
+<ul>
+<li><strong>Compra y conserva:</strong> invierte en empresas sólidas o ETFs y mantenlas a largo plazo.</li>
+<li><strong>Diversificación:</strong> no pongas todo en una sola acción.</li>
+<li><strong>Fondos indexados / ETFs:</strong> opción simple y menos riesgosa para empezar.</li>
+<li><strong>Reinversión de dividendos:</strong> si recibes dividendos, úsalos para comprar más acciones.</li>
+</ul>
+
+<div class="accordion">
+<button class="acc-btn" aria-expanded="false">¿Qué es un ETF y por qué es útil?</button>
+<div class="panel"><p>Un ETF es un fondo que replica un índice (ej.: S&P 500). Ofrece diversificación instantánea y suele tener comisiones bajas.</p></div>
+</div>
+</section>
+
+<!-- Risks -->
+<section id="riesgos" class="card fade-up">
+<h2>⚠️ Riesgos importantes</h2>
+<ul>
+<li>Perder parte o la totalidad de la inversión en empresas con mal desempeño.</li>
+<li>Tomar decisiones por recomendaciones no verificadas en redes sociales.</li>
+<li>Gastar dinero que necesitas para emergencias.</li>
+<li>No diversificar y concentrar excesivamente en una sola acción.</li>
+</ul>
+
+<div class="highlight">
+<strong>Regla práctica:</strong> ten un fondo de emergencia (3–6 meses de gastos) antes de invertir con cantidades importantes.
+</div>
+</section>
+
+<!-- Comparison / examples -->
+<section class="card fade-up">
+<h2>🔎 Ejemplos y comparaciones (rápidas)</h2>
+<table class="compare">
+<thead><tr><th>Enfoque</th><th>Riesgo</th><th>Potencial</th></tr></thead>
+<tbody>
+<tr><td>Acciones individuales (tech)</td><td>Alto</td><td>Alto</td></tr>
+<tr><td>ETFs indexados</td><td>Bajo-moderado</td><td>Moderado</td></tr>
+<tr><td>Penny stocks</td><td>Muy alto</td><td>Especulativo</td></tr>
+</tbody>
+</table>
+
+<p style="margin-top:10px;color:var(--muted)">No recomiendo comenzar con penny stocks. Para aprender, mejor ETFs o acciones de empresas grandes y estables.</p>
+</section>
+
+<!-- Resources -->
+<section id="recursos" class="card fade-up">
+<h2>📚 Recursos útiles</h2>
+<ul>
+<li>Investopedia — Definiciones y tutoriales básicos.</li>
+<li>Morningstar — Análisis de fondos y acciones.</li>
+<li>Foros y comunidades (usa con criterio): Reddit (r/investing), canales educativos en YouTube.</li>
+<li>Calculadoras de interés compuesto: busca "compound interest calculator".</li>
+</ul>
+
+<div class="highlight">
+<strong>Recurso local:</strong> verifica si tu país ofrece cursos básicos gratuitos o centros de educación financiera.
+</div>
+</section>
+
+<!-- FAQ expanded -->
+<section class="card fade-up">
+<h2>❓ Preguntas frecuentes (FAQ)</h2>
+
+<div class="accordion">
+<button class="acc-btn" aria-expanded="false">¿Es seguro invertir desde Latinoamérica?</button>
+<div class="panel"><p>Sí, siempre que elijas plataformas reguladas y leas los términos. Muchas apps internacionales permiten aperturas desde LATAM.</p></div>
+</div>
+
+<div class="accordion">
+<button class="acc-btn" aria-expanded="false">¿Tengo que pagar impuestos?</button>
+<div class="panel"><p>Depende de tu país. Infórmate sobre la normativa local; en muchos casos debes declarar ganancias de capital.</p></div>
+</div>
+
+<div class="accordion">
+<button class="acc-btn" aria-expanded="false">¿Puedo perder dinero rápido?</button>
+<div class="panel"><p>Sí, especialmente si inviertes en activos especulativos. Por eso recomendamos diversificar y pensar en el largo plazo.</p></div>
+</div>
+</section>
+
+<!-- Glossary -->
+<section class="card fade-up">
+<h2>📖 Glosario rápido</h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px">
+<div style="background:var(--glass);padding:10px;border-radius:8px">
+<strong>Acción</strong>
+<p class="small">Parte de propiedad de una empresa.</p>
+</div>
+<div style="background:var(--glass);padding:10px;border-radius:8px">
+<strong>ETF</strong>
+<p class="small">Fondo que sigue un índice o sector.</p>
+</div>
+<div style="background:var(--glass);padding:10px;border-radius:8px">
+<strong>Dividendo</strong>
+<p class="small">Pago que la empresa da a sus accionistas.</p>
+</div>
+<div style="background:var(--glass);padding:10px;border-radius:8px">
+<strong>Volatilidad</strong>
+<p class="small">Variación del precio en el tiempo.</p>
+</div>
+</div>
+</section>
+
+</main>
+
+<!-- SIDEBAR -->
+<aside class="card fade-up">
+<h3 style="margin:0 0 8px 0;color:var(--accent)">Empieza hoy</h3>
+<p class="small">Sigue estos 3 pasos rápidos para dar tu primer paso:</p>
+<ol style="color:var(--muted);margin-left:18px">
+<li>Elige una app confiable.</li>
+<li>Deposita una cantidad pequeña para practicar.</li>
+<li>Programa una inversión recurrente mensual.</li>
+</ol>
+
+<a class="btn-full" href="#como" style="display:block;text-align:center">Comenzar ahora</a>
+
+<div style="margin-top:14px">
+<h4 style="margin:0 0 8px 0;color:var(--accent)">Calculadora rápida</h4>
+<label class="small" for="monto">Monto inicial (USD)</label>
+<input id="monto" type="number" value="50" style="width:100%;padding:8px;margin-top:6px;border-radius:8px;border:1px solid rgba(0,0,0,0.06)">
+<label class="small" for="mensual" style="margin-top:8px;display:block">Aporte mensual (USD)</label>
+<input id="mensual" type="number" value="20" style="width:100%;padding:8px;margin-top:6px;border-radius:8px;border:1px solid rgba(0,0,0,0.06)">
+<button id="calcBtn" class="pill" style="margin-top:10px">Calcular ejemplo</button>
+<div id="calcRes" style="margin-top:10px;color:var(--muted)"></div>
+</div>
+
+<div style="margin-top:18px">
+<h4 style="margin:0 0 8px 0;color:var(--accent)">Recursos rápidos</h4>
+<div class="pill-grid">
+<a class="pill" href="#recursos">Artículos</a>
+<a class="pill" href="#apps">Apps</a>
+<a class="pill" href="#riesgos">Riesgos</a>
+</div>
+</div>
+</aside>
+</div>
+
+</main>
+
+<footer>
+<div style="max-width:1050px;margin:0 auto;padding:12px;color:var(--muted)">
+© 2025 — <strong>Invierte Fácil</strong>. Información con fines educativos. Nada de lo publicado aquí es asesoría financiera personalizada. Consulta con un profesional para decisiones importantes. <br>
+Contacto: ejemplo@tusitio.com
+</div>
+</footer>
+
+<script>
+// Theme toggle (light/dark) + persist en localStorage
+(function(){
+const btn = document.getElementById('themeToggle');
+const root = document.documentElement;
+const saved = localStorage.getItem('theme') || 'dark';
+if(saved === 'light') root.setAttribute('data-theme','light');
+else root.removeAttribute('data-theme');
+
+function updateBtn(){
+const theme = root.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
+btn.textContent = theme === 'light' ? '🌞' : '🌙';
+btn.setAttribute('aria-pressed', theme === 'light');
+}
+updateBtn();
+
+btn.addEventListener('click', ()=>{
+if(root.getAttribute('data-theme') === 'light'){
+root.removeAttribute('data-theme');
+localStorage.setItem('theme','dark');
+} else {
+root.setAttribute('data-theme','light');
+localStorage.setItem('theme','light');
+}
+updateBtn();
+});
+})();
+
+// Accordions
+document.querySelectorAll('.acc-btn').forEach(btn=>{
+btn.addEventListener('click', ()=>{
+const expanded = btn.getAttribute('aria-expanded') === 'true';
+btn.setAttribute('aria-expanded', String(!expanded));
+const panel = btn.nextElementSibling;
+if(!panel) return;
+if(panel.style.display === 'block'){ panel.style.display = 'none'; }
+else{ panel.style.display = 'block'; }
+});
+});
+
+// Fade-up reveal on scroll
+const observer = new IntersectionObserver((entries)=>{
+entries.forEach(e=>{
+if(e.isIntersecting) e.target.classList.add('visible');
+});
+}, {threshold:0.12});
+document.querySelectorAll('.fade-up').forEach(el=>observer.observe(el));
+
+// Simple compound interest + monthly contribution example
+document.getElementById('calcBtn').addEventListener('click', ()=>{
+const P = parseFloat(document.getElementById('monto').value) || 0; // initial
+const m = parseFloat(document.getElementById('mensual').value) || 0; // monthly
+const r = 0.07; // annual return 7%
+const years = 10;
+// Future value formula: FV = P*(1+r)^t + m* [((1+r)^t -1)/r] * (r/12) approx using monthly compounding
+const n = 12;
+const t = years;
+const monthlyRate = r / n;
+const FV_P = P * Math.pow(1 + monthlyRate, n*t);
+const FV_m = m * ( (Math.pow(1+monthlyRate, n*t) - 1) / monthlyRate );
+const FV = FV_P + FV_m;
+document.getElementById('calcRes').textContent = `En ${years} años podrías tener aproximadamente $${Math.round(FV).toLocaleString()} USD (suponiendo un 7% anual).`;
+});
+
+// Smooth close of panels when clicking outside (small UX improvement)
+document.addEventListener('click', (ev)=>{
+const isBtn = ev.target.closest('.acc-btn');
+if(isBtn) return;
+document.querySelectorAll('.panel').forEach(p=>{
+const btn = p.previousElementSibling;
+if(btn && btn.getAttribute('aria-expanded') === 'true'){
+btn.setAttribute('aria-expanded','false');
+p.style.display = 'none';
+}
+});
+});
+</script>
+
+</body>
+</html>
